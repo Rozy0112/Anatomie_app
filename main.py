@@ -14,7 +14,7 @@ from kivy.uix.textinput import TextInput
 from kivy.graphics import Color, RoundedRectangle
 from kivy.core.window import Window
 Window.clearcolor=(0.04,0.07,0.18,1)
-DOSSIER="/storage/emulated/0/python/"
+DOSSIER=""
 SYSTEMES={}
 SYSTEMES["Squelettique"]=("squelettique.jpg","""DEFINITION
 206 os chez l'adulte, environ 300 a la naissance. Certains fusionnent en grandissant, comme ceux du crane et du bassin. L'os n'est pas mort : il se detruit et se reconstruit en permanence. En 10 ans, presque tout ton squelette est renouvele.
