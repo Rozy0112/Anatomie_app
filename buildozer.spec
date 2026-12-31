@@ -1,13 +1,14 @@
 [app]
-title = Anatomie
+title = Quiz Anatomie Humaine
 package.name = anatomie
 package.domain = org.rozy
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
-version = 0.1
+version = 0.2
 requirements = python3,kivy,charset_normalizer==3.3.2
 orientation = portrait
 fullscreen = 0
+icon.filename = %(source.dir)s/logo.jpg
 android.api = 33
 android.minapi = 24
 android.ndk = 25b
