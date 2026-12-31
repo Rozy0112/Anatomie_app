@@ -9,7 +9,7 @@ requirements = python3,kivy,charset_normalizer==3.3.2
 orientation = portrait
 fullscreen = 0
 icon.filename = %(source.dir)s/logo.jpg
-android.api = 35
+android.api = 34
 android.minapi = 24
 android.ndk = 25b
 android.accept_sdk_license = True
